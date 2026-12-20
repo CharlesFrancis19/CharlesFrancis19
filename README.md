@@ -2,9 +2,9 @@
 
 <img src="assets/header.gif" width="100%" alt="Charles Francis - software developer at his desk in Hamilton, NZ"/>
 
-<h1>Kia ora, I'm Charles Francis</h1>
+<p align="center"><font size="6"><b>Kia ora, I'm Charles Francis</b></font></p>
 
-<h3>Software Developer · Hamilton, New Zealand</h3>
+<p align="center"><font size="4"><b>Software Developer · Hamilton, New Zealand</b></font></p>
 
 *Master of Information Technology — University of Waikato*
 
@@ -14,7 +14,7 @@
 
 </div>
 
-<h2>About me</h2>
+<p><font size="5"><b>About me</b></font></p>
 
 I build practical software across the stack — **C# / .NET APIs, React front ends,
 Python services and Flutter mobile apps**, with SQL Server and PostgreSQL underneath.
@@ -29,7 +29,7 @@ through C#, Flutter, React, Angular, Java and Python.
 
 ---
 
-<h2>Tech stack</h2>
+<p><font size="5"><b>Tech stack</b></font></p>
 
 **Languages**
 
@@ -54,7 +54,7 @@ through C#, Flutter, React, Angular, Java and Python.
 
 ---
 
-<h2>Featured projects</h2>
+<p><font size="5"><b>Featured projects</b></font></p>
 
 | Project | What it is |
 |---|---|
@@ -66,7 +66,7 @@ through C#, Flutter, React, Angular, Java and Python.
 
 ---
 
-<h2>GitHub stats</h2>
+<p><font size="5"><b>GitHub stats</b></font></p>
 
 <div align="center">
 
