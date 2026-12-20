@@ -1,8 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Charles%20Francis&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Developer%20%C2%B7%20Hamilton%2C%20New%20Zealand&descAlignY=55&descSize=16" width="100%"/>
+<img src="assets/header.gif" width="100%" alt="Charles Francis - software developer at his desk in Hamilton, NZ"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=C%23+%2F+.NET+APIs;React+%2B+TypeScript;Python+services;Flutter+mobile+apps;Building+something+every+day)](https://github.com/CharlesFrancis19)
+# Kia ora, I'm Charles Francis
+
+### Software Developer · Hamilton, New Zealand
+
+*Master of Information Technology — University of Waikato*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/charles-francis-6b8678247)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://hey-charles.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aakaashcharleswork@gmail.com)
 
 </div>
 
