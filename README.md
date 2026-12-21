@@ -70,7 +70,7 @@ through C#, Flutter, React, Angular, Java and Python.
 
 <div align="center">
 
-![Charles's GitHub stats](https://github-readme-stats.vercel.app/api?username=CharlesFrancis19&show_icons=true&theme=tokyonight&hide_border=true)
+![Charles's GitHub stats](https://github-readme-stats.vercel.app/api?username=CharlesFrancis19&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=CharlesFrancis19&layout=compact&theme=tokyonight&hide_border=true)
 
